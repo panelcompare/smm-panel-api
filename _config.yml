@@ -1,0 +1,8 @@
+title: "SMM panel API (v2): reference and clients"
+description: "SMM panel API v2 reference with Python, Node.js and PHP clients and a mock server. Works with any panel."
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude: [tests]
